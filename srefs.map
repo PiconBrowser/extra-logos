@@ -1,0 +1,5 @@
+# sref=logoname
+# sref: service reference with "_" instead of ":" (case-insensitive).
+# Shorter entries act as prefix, the longest match wins.
+# logoname: logo name without variant suffix and extension.
+8192=hdmi_in
